@@ -9,3 +9,6 @@ wheels/
 # Virtual environments
 .venv
 *.xlsx
+
+# macos
+.DS_Store
